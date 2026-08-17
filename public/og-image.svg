@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#E8DFD2"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#4A3527"/>
+
+  <path d="M180 440 L600 110 L1020 440 Z" fill="#B0653A"/>
+  <path d="M480 180 C430 280, 480 340, 600 410" stroke="#E8DFD2" stroke-width="4" fill="none"/>
+  <path d="M720 180 C770 280, 720 340, 600 410" stroke="#E8DFD2" stroke-width="4" fill="none"/>
+
+  <text x="600" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="120" fill="#3A2A1F">Leire</text>
+  <text x="600" y="370" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#96522E" letter-spacing="10">CERAMICS STUDIO — COPENHAGEN</text>
+
+  <text x="180" y="530" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#5C4E41">Made by hand, fired with patience.</text>
+  <text x="180" y="572" font-family="'Courier New', monospace" font-size="14" fill="#97876F" letter-spacing="3">THREE FIRINGS · NO SHORTCUTS · JÆGERSBORGADE 42</text>
+</svg>
