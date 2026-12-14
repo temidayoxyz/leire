@@ -9,8 +9,8 @@ Leire is a fictional ceramics studio on Jægersborggade in Nørrebro, run by thr
 ## Design Direction
 
 - **Visual style**: Tactile clay — warm sand, terracotta, deep umber
-- **Typography**: Fraunces (soft serif) + Karla (grotesque body)
-- **Palette**: Sand `#E8DFD2`, Clay `#B0653A`, Umber `#4A3527`
+- **Typography**: Zilla Slab (slab serif) + Karla (grotesque body)
+- **Palette**: Sand `#E8DFD2`, Clay `#8F522F`, Umber `#4A3527`
 - **Imagery**: Photography-led — hands on the wheel, objects, kiln (Pexels, stored locally)
 - **Motion**: Scroll reveals, hover zooms
 - **Architecture**: Multi-page — home (8 sections), objects, studio, contact
