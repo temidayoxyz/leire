@@ -93,7 +93,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Leire Keramik · København</span>
+      <span class="footer-copy">© 2026 Leire Keramik, København</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/leire" target="_blank" rel="noopener noreferrer" aria-label="Leire on GitHub">
         ${GH_ICON} temidayoxyz/leire
       </a>
