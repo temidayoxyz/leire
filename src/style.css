@@ -992,3 +992,101 @@ ul { list-style: none; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
 .form-note { font-size: 0.78rem; color: var(--ink-mute); }
+
+/* ── Homepage hero: shelf ── */
+
+.hero--shelf {
+  min-height: 0;
+  display: block;
+  padding-top: 66px;
+  background: var(--sand);
+  isolation: auto;
+  overflow: visible;
+}
+
+.hero--shelf::after { display: none; }
+
+.hero--shelf :focus-visible { outline-color: var(--clay); }
+
+.hero--shelf .hero-copy {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  column-gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: start;
+  padding-top: clamp(2.25rem, 4vw, 3.5rem);
+  padding-bottom: 0;
+}
+
+.hero--shelf .hero-copy h1 {
+  grid-column: 1;
+  color: var(--ink);
+  margin-bottom: 0;
+}
+
+.hero--shelf .hero-side {
+  grid-column: 2;
+  padding-top: 0.4rem;
+}
+
+.hero--shelf .hero-copy .lede {
+  color: var(--ink-soft);
+  margin-top: 0;
+}
+
+.hero--shelf .hero-actions {
+  margin-top: 1.75rem;
+}
+
+.hero--shelf .btn-ghost {
+  border-color: var(--rule);
+  color: var(--ink);
+}
+
+.hero--shelf .btn-ghost:hover {
+  border-color: var(--ink);
+  background: var(--surface);
+}
+
+.hero--shelf .shelf {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: clamp(1rem, 2.5vw, 2rem);
+  align-items: end;
+  margin-top: clamp(2rem, 3.5vw, 3rem);
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+  border-bottom: 8px solid var(--umber);
+}
+
+.hero--shelf .shelf-photo {
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.hero--shelf .shelf-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero--shelf .shelf-photo--tall { height: clamp(260px, 32vw, 380px); }
+.hero--shelf .shelf-photo--mid { height: clamp(210px, 26vw, 305px); }
+.hero--shelf .shelf-photo--short { height: clamp(170px, 20vw, 240px); }
+
+@media (max-width: 760px) {
+  .hero--shelf .hero-copy {
+    grid-template-columns: 1fr;
+  }
+
+  .hero--shelf .hero-copy h1 { margin-bottom: 1.25rem; }
+
+  .hero--shelf .hero-side {
+    grid-column: 1;
+    padding-top: 0;
+  }
+
+  .hero--shelf .shelf { gap: 0.75rem; }
+
+  .hero--shelf .shelf-photo--tall { height: 220px; }
+  .hero--shelf .shelf-photo--mid { height: 175px; }
+  .hero--shelf .shelf-photo--short { height: 140px; }
+}
